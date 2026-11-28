@@ -8,6 +8,7 @@
 
 | 平台 | 专题入口 | 重点解决的问题 |
 | --- | --- | --- |
+| 风云变 | [风云变国外地区限制怎么看？找第30集正片，分清两种报错](docs/fengyunbian-overseas.md) | 芒果TV第30集、错误码40005与022534、WeTV条目 |
 | 国内应用下载 | [国外怎么下载国内软件](docs/china-app-download-overseas.md) | 官方发行入口、商店地区、安卓安装与下载失败区分 |
 | 风行视频 | [风行视频在国外地区限制怎么办](docs/funshion-video-overseas.md) | 免费与付费点播区别、地区提示及连接排查 |
 | 腾讯视频 | [腾讯视频海外怎么看](docs/tencent-video.md) | 单集无法播放、地区提示、网页与 App 表现不同 |

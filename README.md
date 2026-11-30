@@ -8,6 +8,7 @@
 
 | 平台 | 专题入口 | 重点解决的问题 |
 | --- | --- | --- |
+| 微信视频号直播 | [国外可以看国内视频号直播吗？从微信群进直播，区分地区提示和直播密码](docs/wechat-channels-live-overseas.md) | 群聊邀请、直播密码和主办方回看入口 |
 | 国内高尔夫频道 | [在境外怎么看国内高尔夫频道直播？找对频道和比赛轮次](docs/golf-channel-overseas.md) | 高尔夫频道节目单、比赛轮次与回看入口 |
 | 花椒直播 | [国外怎么看花椒直播？用手机进原直播间，分清短视频和直播](docs/huajiao-live-overseas.md) | 单房间报错、主播动态与直播伴侣区别 |
 | Apple TV | [apple tv 看国内电视怎么操作？用电视 App 或隔空播放看节目](docs/apple-tv-chinese-channels-overseas.md) | 电视版 App、隔空播放和盒子直播放排查 |

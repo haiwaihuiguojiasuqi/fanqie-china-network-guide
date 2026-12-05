@@ -8,6 +8,7 @@
 
 | 平台 | 专题入口 | 重点解决的问题 |
 | --- | --- | --- |
+| 与凤行 | [与凤行国外地区限制怎么看？核对芒果正片和 WeTV 两个版本](docs/the-legend-of-shen-li-overseas.md) | 芒果正片、WeTV 两个条目和音轨核对 |
 | CCTV 手机电视 | [国外怎么看cctv手机电视？认准 App，分清频道直播与音频回听](docs/cctv-mobile-tv-overseas.md) | App 识别、地区提示、频道直播和音频回听 |
 | 哔哩哔哩直播 | [b站海外直播怎么看？找对直播间、体育赛事入口和赛后回放](docs/bilibili-live-overseas.md) | 原房间定位、体育赛事直播与赛后回放区别 |
 | 爱奇艺随刻 | [国外怎么看爱奇艺随刻？找到正片，再排查地区限制](docs/iqiyi-suike-overseas.md) | 随刻正片与短片、同集测试及国际版节目入口 |

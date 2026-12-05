@@ -129,6 +129,7 @@
 
 | 游戏 | 专题入口 | 重点解决的问题 |
 | --- | --- | --- |
+| 遇见逆水寒国服 | [国外玩遇见逆水寒打不开怎么办？先确认是不是九游渠道](docs/meet-nishuihan-jiuyou-login.md) | 九游渠道停运、网易版入口及剧情加载超时 |
 | 超进化物语2国服 | [国外玩超进化物语2打不开怎么办？分清旧雷霆账号和新客户端](docs/evolution-story-2-cn-migration.md) | 雷霆账号迁移、渠道更新和选区超时 |
 | 逍遥情缘手游国服 | [国外玩逍遥情缘打不开怎么办？先辨认天穹手游和 TapTap 新服](docs/xiaoyao-qingyuan-mobile-cn.md) | 天穹账号、TapTap 新服及选区超时 |
 | 晶核国服 | [国外怎么玩晶核？先认国服客户端，再选常规服或赛季服](docs/crystal-of-atlan-cn-season.md) | 官方三端、渠道账号、常规服与赛季服 |

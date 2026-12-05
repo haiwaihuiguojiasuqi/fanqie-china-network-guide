@@ -129,6 +129,7 @@
 
 | 游戏 | 专题入口 | 重点解决的问题 |
 | --- | --- | --- |
+| 逍遥情缘手游国服 | [国外玩逍遥情缘打不开怎么办？先辨认天穹手游和 TapTap 新服](docs/xiaoyao-qingyuan-mobile-cn.md) | 天穹账号、TapTap 新服及选区超时 |
 | 晶核国服 | [国外怎么玩晶核？先认国服客户端，再选常规服或赛季服](docs/crystal-of-atlan-cn-season.md) | 官方三端、渠道账号、常规服与赛季服 |
 | 逆水寒端游国服 | [国外玩逆水寒打不开怎么办？确认端游入口，分辨排队和连区失败](docs/nishuihan-pc-cn-login.md) | 端游入口、黄金畅玩服排队、选区与验证 |
 | 坦克世界电脑国服 | [国外打坦克世界卡怎么办？看对局 Ping、FPS 和云游戏串流](docs/world-of-tanks-cn-lag.md) | 对局 Ping、FPS、云串流与 100 毫秒对照 |

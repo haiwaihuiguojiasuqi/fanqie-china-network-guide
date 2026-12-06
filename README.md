@@ -8,6 +8,7 @@
 
 | 平台 | 专题入口 | 重点解决的问题 |
 | --- | --- | --- |
+| 咪咕视频海外版提示 | [咪咕视频显示已切到海外版怎么办？从体育赛程重新进原直播](docs/migu-video-overseas-version.md) | 按原场次找直播，区分地区、详情页与爱看版 |
 | 偷偷藏不住 | [偷偷藏不住国外地区限制怎么看？认准 25 集剧版和海外入口](docs/hidden-love-youku-overseas.md) | 25 集正片、CP 剪辑版与 YOUKU 国际版和 Netflix |
 | 央视影音 CBOX 缓存播放 | [如何国外看央视影音下载的视频呢？从 CBOX 下载列表打开](docs/cctv-yingyin-cbox-offline-overseas.md) | PC 下载列表、离线试播与节目单回看区别 |
 | 咪咕视频已下载内容 | [咪咕视频地区限制了下载能看吗？在原手机分开检查缓存和在线播放](docs/migu-video-offline-overseas.md) | 原机缓存验收、在线播放和赛事权益 |

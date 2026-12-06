@@ -8,6 +8,7 @@
 
 | 平台 | 专题入口 | 重点解决的问题 |
 | --- | --- | --- |
+| 央视影音 CBOX 缓存播放 | [如何国外看央视影音下载的视频呢？从 CBOX 下载列表打开](docs/cctv-yingyin-cbox-offline-overseas.md) | PC 下载列表、离线试播与节目单回看区别 |
 | 咪咕视频已下载内容 | [咪咕视频地区限制了下载能看吗？在原手机分开检查缓存和在线播放](docs/migu-video-offline-overseas.md) | 原机缓存验收、在线播放和赛事权益 |
 | 与凤行 | [与凤行国外地区限制怎么看？核对芒果正片和 WeTV 两个版本](docs/the-legend-of-shen-li-overseas.md) | 芒果正片、WeTV 两个条目和音轨核对 |
 | CCTV 手机电视 | [国外怎么看cctv手机电视？认准 App，分清频道直播与音频回听](docs/cctv-mobile-tv-overseas.md) | App 识别、地区提示、频道直播和音频回听 |

@@ -132,6 +132,7 @@
 
 | 游戏 | 专题入口 | 重点解决的问题 |
 | --- | --- | --- |
+| 英雄联盟国服 | [国外怎么下国服lol？认准腾讯下载中心再连接国服](docs/lol-cn-official-download-overseas.md) | 腾讯国服客户端下载、外服区分与海外登录 |
 | 兵人大战国服 | [兵人大战国外无法登陆怎么办？国服连接、客户端版本与旧角色排查](docs/army-men-strike-cn-client-update.md) | 海外连接、旧客户端更新及原角色核查 |
 | 万王之王3D中国大陆版 | [万王之王3d国外无法登陆怎么办？区分国服线路、QQ微信角色与地区版本](docs/world-of-kings-cn-account-region.md) | 国服连接、QQ微信角色与台湾版本关服辨认 |
 | 三国战纪手游国服 | [三国战纪国外无法登陆怎么办？国服连接、原渠道安装包与角色ID排查](docs/sgzj-cn-channel-package-login.md) | 官方与全渠道安装包辨认、原角色ID及连接超时 |

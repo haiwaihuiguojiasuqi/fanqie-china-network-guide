@@ -8,6 +8,7 @@
 
 | 平台 | 专题入口 | 重点解决的问题 |
 | --- | --- | --- |
+| QQ 音乐 App | [qq音乐海外下载方法：iPhone 与安卓官方入口怎么选？](docs/qq-music-app-download-overseas.md) | iPhone 商店地区、安卓官方入口与歌曲下载区别 |
 | 网易云音乐 App | [网易云音乐海外下载怎么做？区分 App 安装与歌曲地区限制](docs/netease-music-app-download-overseas.md) | 官方客户端入口、商店地区与歌曲下载区别 |
 | 咪咕视频海外版提示 | [咪咕视频显示已切到海外版怎么办？从体育赛程重新进原直播](docs/migu-video-overseas-version.md) | 按原场次找直播，区分地区、详情页与爱看版 |
 | 偷偷藏不住 | [偷偷藏不住国外地区限制怎么看？认准 25 集剧版和海外入口](docs/hidden-love-youku-overseas.md) | 25 集正片、CP 剪辑版与 YOUKU 国际版和 Netflix |

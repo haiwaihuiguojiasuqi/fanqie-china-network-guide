@@ -8,6 +8,7 @@
 
 | 平台 | 专题入口 | 重点解决的问题 |
 | --- | --- | --- |
+| 央视影音客户端安装 | [在国外看央视影音怎么下载？手机、平板与CBOX入口这样选](docs/cctv-yingyin-app-download-overseas.md) | iPhone与HD条目、Android平板、桌面版与商店下载排查 |
 | 腾讯会议与VooV | [国外用腾讯会议：VooV选择、美国入会与连接排查](docs/tencent-meeting-overseas.md) | 手机号与客户端选择、美国入会、主持人准入和音视频排查 |
 | QQ音乐一起听 | [qq一起听国外受限怎么办？分清单曲播放、房间与好友邀请](docs/qq-music-listen-together-overseas.md) | 海外双方单曲对照、好友邀请与付费提示分流 |
 | B站海外开播 | [b站可以海外直播吗？开播入口、资格提示与推流掉线处理](docs/bilibili-broadcast-overseas.md) | 开播资格、手机入口更新、主播上行与编码排查 |

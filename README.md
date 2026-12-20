@@ -8,6 +8,7 @@
 
 | 平台 | 专题入口 | 重点解决的问题 |
 | --- | --- | --- |
+| 喜马拉雅会员海外使用 | [喜马拉雅会员出国能用吗？分清地区提示、会员类别和有效期](docs/ximalaya-membership-overseas.md) | 专辑地区范围、平台与主播会员、分层有效期及到期缓存权限 |
 | QQ音乐手机账号登录 | [qq音乐海外手机登录：先选对QQ或微信原账号](docs/qq-music-account-login-overseas.md) | 原QQ/微信身份核对、绿钻独立与授权问题 |
 | B站海外账号登录 | [国外能登录b站吗？手机号验证、账号找回与播放限制](docs/bilibili-account-login-overseas.md) | 手机号区号与验证、原账号找回及会员播放限制 |
 | 世界杯回放 | [在国外怎么看世界杯回放？央视赛事页与FIFA+查找方法](docs/world-cup-replays-overseas.md) | 按届次查央视回放、FIFA+档案及整场与集锦区别 |

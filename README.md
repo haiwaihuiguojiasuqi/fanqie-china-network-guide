@@ -143,6 +143,7 @@
 
 | 游戏 | 专题入口 | 重点解决的问题 |
 | --- | --- | --- |
+| 王者荣耀国服下载 | [美国怎么下载王者荣耀？先分清国服与Honor of Kings](docs/honor-of-kings-download-us.md) | 美国安卓与iPhone下载国服、识别国际版、商店地区条件和原角色登录 |
 | 原神国服PC安装 | [在国外怎么下载原神？国服PC安装与已有资源关联](docs/genshin-pc-download-overseas.md) | 米哈游启动器、已有资源关联与安装阶段分流 |
 | 300大作战 | [300大作战国外无法登陆怎么办？先查维护再排查国服连接](docs/300-battle-cn-maintenance-login.md) | 官网版本、停服公告与海外连接超时分辨 |
 | 英雄联盟国服 | [国外怎么下国服lol？认准腾讯下载中心再连接国服](docs/lol-cn-official-download-overseas.md) | 腾讯国服客户端下载、外服区分与海外登录 |

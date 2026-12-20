@@ -8,6 +8,7 @@
 
 | 平台 | 专题入口 | 重点解决的问题 |
 | --- | --- | --- |
+| B站海外账号登录 | [国外能登录b站吗？手机号验证、账号找回与播放限制](docs/bilibili-account-login-overseas.md) | 手机号区号与验证、原账号找回及会员播放限制 |
 | 世界杯回放 | [在国外怎么看世界杯回放？央视赛事页与FIFA+查找方法](docs/world-cup-replays-overseas.md) | 按届次查央视回放、FIFA+档案及整场与集锦区别 |
 | 网易云音乐离线播放 | [网易云下载的音乐国外能听吗？本机离线、会员到期与换机排查](docs/netease-music-offline-overseas.md) | 已下载歌曲的本机播放、到期权益与换机下载 |
 | 国内高校网络 | [国外上国内高校办公网络的加速器：校园VPN、账号权限与线路怎么分](docs/university-network-overseas.md) | 学校VPN与WebVPN范围、二次验证、业务权限及公网线路对照 |

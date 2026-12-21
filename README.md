@@ -8,6 +8,7 @@
 
 | 平台 | 专题入口 | 重点解决的问题 |
 | --- | --- | --- |
+| 咪咕视频会员支付 | [在国外怎么开咪咕视频vip？支付失败、话费有效期与续费管理](docs/migu-video-vip-payment-overseas.md) | 原账号开通、支付与续扣失败、话费钻石包月账期及续费管理 |
 | 虎牙海外开播 | [虎牙海外怎么直播？电脑、手机与OBS开播入口怎么选](docs/huya-broadcast-overseas.md) | 电脑与虎牙助手入口、自定义场景与OBS推流、认证和上传断线排查 |
 | QQ音乐会员海外权益 | [qq音乐会员在国外能用吗？地区限制、单独付费与电视权益分开看](docs/qq-music-membership-overseas.md) | 地区与会员分流、数字专辑额外付费、电视音箱和到期下载 |
 | 优酷会员开通与支付 | [在国外怎么开优酷vip？开通步骤与支付失败处理](docs/youku-vip-payment-overseas.md) | 订单与权益分查、Apple付款失败、游客绑定和连续包管理 |

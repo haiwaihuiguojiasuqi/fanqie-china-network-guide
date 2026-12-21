@@ -149,6 +149,7 @@
 
 | 游戏 | 专题入口 | 重点解决的问题 |
 | --- | --- | --- |
+| 完美世界竞技平台 | [国外怎么玩完美竞技平台？CS2电脑入口、连接与延迟排查](docs/perfect-world-arena-cs2-overseas.md) | CS2本体与电脑/手机入口、平台进房和连接故障分流 |
 | 云顶之弈国服测试环境 | [海外党怎么玩云顶之弈国服测试服？官方入口与连接步骤](docs/tft-cn-test-server-overseas.md) | 腾讯体验服下载区块、WeGame与Riot PBE区分、开放提示及海外连接排查 |
 | Steam商店国家 | [steam回国区：人在海外能改吗，回国后怎么处理？](docs/steam-store-country-china.md) | 迁居与旅行、三个月更改间隔、本地付款及国服线路与商店交易区分 |
 | 王者荣耀国服下载 | [美国怎么下载王者荣耀？先分清国服与Honor of Kings](docs/honor-of-kings-download-us.md) | 美国安卓与iPhone下载国服、识别国际版、商店地区条件和原角色登录 |

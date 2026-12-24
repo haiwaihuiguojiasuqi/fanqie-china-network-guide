@@ -8,6 +8,7 @@
 
 | 平台 | 专题入口 | 重点解决的问题 |
 | --- | --- | --- |
+| Mac回国连接 | [mac回国加速器怎么连接？VPN、网络代理和后台项目分开查](docs/mac-return-connection-settings.md) | 系统VPN、按网络服务设置代理、后台活动与网络扩展 |
 | iPhone回国连接 | [苹果回国vpn怎么用？分清客户端、描述文件和iCloud专用代理](docs/iphone-return-vpn-settings.md) | 客户端连接、描述文件与iCloud专用代理的区别和排查 |
 | Android回国连接 | [安卓翻回国内怎么操作？VPN授权、换软件掉线和断开后没网分开看](docs/android-return-vpn-connection.md) | 安装后VPN授权、同资料服务冲突与断开后联网设置 |
 | 在线回国网页与App连接 | [在线翻墙回国能代替客户端吗？网页代理与App连接要分开看](docs/web-return-vpn-browser-scope.md) | 网页代理、浏览器扩展与系统客户端的范围和授权区别 |

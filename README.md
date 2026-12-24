@@ -8,6 +8,7 @@
 
 | 平台 | 专题入口 | 重点解决的问题 |
 | --- | --- | --- |
+| 回国连接的全局与分流 | [全局回国vpn是什么意思？分清流量范围、设备范围和IP查询](docs/global-return-vpn-scope.md) | 流量范围、设备范围、VPN图标和IP查询分别能说明什么 |
 | 海外中文听书App选择 | [海外华人听书app怎么选？有声书、广播和儿童故事按需求找](docs/chinese-audiobook-apps-overseas.md) | 按有声书、实时广播和儿童故事选入口，核对演播版本与收听方式 |
 | 网易云音乐手机登录 | [网易云音乐海外手机登录：区号怎么选、旧号码停用与网页扫码](docs/netease-music-phone-login-overseas.md) | 号码归属区号、旧号码停用换绑与网页扫码确认，保留原账号歌单 |
 | 欧洲杯集锦与回放 | [海外如何观看欧洲杯比赛集锦？EURO2024官方条目与整场回放怎么找](docs/euro-highlights-replays-overseas.md) | EURO2024官方集锦、进球合集与全场回放的区别，国内平台地区提示重连 |

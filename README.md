@@ -8,6 +8,7 @@
 
 | 平台 | 专题入口 | 重点解决的问题 |
 | --- | --- | --- |
+| Android回国连接 | [安卓翻回国内怎么操作？VPN授权、换软件掉线和断开后没网分开看](docs/android-return-vpn-connection.md) | 安装后VPN授权、同资料服务冲突与断开后联网设置 |
 | 在线回国网页与App连接 | [在线翻墙回国能代替客户端吗？网页代理与App连接要分开看](docs/web-return-vpn-browser-scope.md) | 网页代理、浏览器扩展与系统客户端的范围和授权区别 |
 | 芒果TV应用下载 | [在国外看芒果tv怎么下载？先认准手机和电视的官方入口](docs/mango-app-download-overseas.md) | 官网手机入口、App Store身份和海外电视端条目的区别 |
 | 芒果TV会员海外权益 | [芒果tv会员海外权限怎么判断？手机、电视和单独付费分开看](docs/mango-membership-overseas-rights.md) | 手机与电视会员范围、不同类型到期时间和单项付费 |

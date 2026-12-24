@@ -161,6 +161,7 @@
 
 | 游戏 | 专题入口 | 重点解决的问题 |
 | --- | --- | --- |
+| 黑神话：悟空PC海外游玩 | [海外如何玩黑神话悟空？先分清游戏本体、测试工具和单机卡顿](docs/black-myth-wukong-overseas-pc.md) | 游戏本体与性能测试工具、中文、空间及单机卡顿的区别 |
 | 我的世界跨境好友联机 | [我的世界在国外怎么跟国内玩？国际版服务器、好友世界与局域网区别](docs/minecraft-friends-overseas.md) | Java与基岩服务器、好友与Realm邀请、远程连接和局域网区别 |
 | 完美世界竞技平台 | [国外怎么玩完美竞技平台？CS2电脑入口、连接与延迟排查](docs/perfect-world-arena-cs2-overseas.md) | CS2本体与电脑/手机入口、平台进房和连接故障分流 |
 | 云顶之弈国服测试环境 | [海外党怎么玩云顶之弈国服测试服？官方入口与连接步骤](docs/tft-cn-test-server-overseas.md) | 腾讯体验服下载区块、WeGame与Riot PBE区分、开放提示及海外连接排查 |

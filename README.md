@@ -8,6 +8,7 @@
 
 | 平台 | 专题入口 | 重点解决的问题 |
 | --- | --- | --- |
+| 腾讯视频会员开通 | [在国外怎么开腾讯视频vip？先分清登录账号、付款渠道与会员到账](docs/tencent-video-vip-payment-account.md) | QQ、微信与手机号充值对象，支付失败和活动权益入账 |
 | B站大会员开通 | [在国外怎么开b站vip？付款失败、已扣款未到账和续费分开处理](docs/bilibili-vip-payment-overseas.md) | 付款未完成、扣款后权益未显示、苹果内购和自动续费 |
 | Windows回国连接 | [电脑回国加速器怎么连接？Windows代理、VPN代理和网络重置分开查](docs/windows-return-proxy-network-reset.md) | 普通代理与VPN代理分开核对、网络重置影响和恢复 |
 | Mac回国连接 | [mac回国加速器怎么连接？VPN、网络代理和后台项目分开查](docs/mac-return-connection-settings.md) | 系统VPN、按网络服务设置代理、后台活动与网络扩展 |

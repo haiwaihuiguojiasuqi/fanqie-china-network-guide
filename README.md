@@ -8,6 +8,7 @@
 
 | 平台 | 专题入口 | 重点解决的问题 |
 | --- | --- | --- |
+| 汽水音乐手机账号登录 | [汽水音乐海外手机登录：认准原抖音账号，再查音乐收藏同步](docs/qishui-music-phone-login-overseas.md) | 原手机号对应抖音账号、首次注册与音乐收藏同步核对 |
 | 酷狗音乐手机账号登录 | [酷狗音乐海外手机登录：原账号、旧手机号和酷狗ID怎样找回](docs/kugou-music-phone-login-overseas.md) | 短信与一键登录、酷狗ID、旧手机号申诉及多账号核对 |
 | 酷我音乐客户端下载 | [海外酷我音乐下载方法：手机、PC与M芯片Mac怎样选入口](docs/kuwo-music-app-download-overseas.md) | 手机与PC官方入口、M芯片Mac条件、主应用和车载版本区别 |
 | 奥运会节目回看 | [海外华人怎么看奥运会视频回放？先按届次和节目类型找](docs/olympic-replays-overseas.md) | 按届次查中文栏目，区分节目完整版、比赛回顾与赛事录像 |

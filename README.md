@@ -8,6 +8,7 @@
 
 | 平台 | 专题入口 | 重点解决的问题 |
 | --- | --- | --- |
+| 咪咕音乐手机账号登录 | [咪咕音乐海外手机登录：第三方授权后，为什么还要短信绑号](docs/migu-music-phone-login-overseas.md) | 首次第三方授权短信绑号、原账号入口与音乐记录核对 |
 | 汽水音乐手机账号登录 | [汽水音乐海外手机登录：认准原抖音账号，再查音乐收藏同步](docs/qishui-music-phone-login-overseas.md) | 原手机号对应抖音账号、首次注册与音乐收藏同步核对 |
 | 酷狗音乐手机账号登录 | [酷狗音乐海外手机登录：原账号、旧手机号和酷狗ID怎样找回](docs/kugou-music-phone-login-overseas.md) | 短信与一键登录、酷狗ID、旧手机号申诉及多账号核对 |
 | 酷我音乐客户端下载 | [海外酷我音乐下载方法：手机、PC与M芯片Mac怎样选入口](docs/kuwo-music-app-download-overseas.md) | 手机与PC官方入口、M芯片Mac条件、主应用和车载版本区别 |

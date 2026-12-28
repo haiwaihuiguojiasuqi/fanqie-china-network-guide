@@ -176,6 +176,7 @@
 
 | 游戏 | 专题入口 | 重点解决的问题 |
 | --- | --- | --- |
+| 卡拉彼丘PC国服 | [国外怎么玩卡拉彼丘？PC国服连接、启动器升级与回归账号排查](docs/strinova-cn-launcher-return-account.md) | PC国服连接、启动器升级与回归等级显示排查 |
 | 牧羊人之心国服 | [怎么在国外玩牧羊人之心？国服连接与七海之渊停服范围](docs/shepherd-cn-channel-closure.md) | 国服连接、七海之渊停服范围与旧角色跟进 |
 | 战意国服 | [在日本怎么玩战意？国服连接、地形卡住与转服提示排查](docs/conquerors-blade-cn-stuck-transfer.md) | 国服连接、地形脱困与转服遗留物资及空白界面 |
 | 造梦无双国服 | [怎么在国外玩造梦无双？国服连接与幽市、速通入口排查](docs/zaomeng-wushuang-cn-menu-changes.md) | 国服连接、幽市速通改名与特定合成关闭范围 |

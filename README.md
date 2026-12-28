@@ -176,6 +176,7 @@
 
 | 游戏 | 专题入口 | 重点解决的问题 |
 | --- | --- | --- |
+| 战意国服 | [在日本怎么玩战意？国服连接、地形卡住与转服提示排查](docs/conquerors-blade-cn-stuck-transfer.md) | 国服连接、地形脱困与转服遗留物资及空白界面 |
 | 造梦无双国服 | [怎么在国外玩造梦无双？国服连接与幽市、速通入口排查](docs/zaomeng-wushuang-cn-menu-changes.md) | 国服连接、幽市速通改名与特定合成关闭范围 |
 | 勇士与冒险国服 | [怎么在国外玩勇士与冒险？国服连接、互通区与安全锁排查](docs/warrior-adventure-cn-interoperability-lock.md) | 国服连接、互通大区与渠道账号及安全锁范围 |
 | 凡人修仙传：人界篇国服 | [怎么在国外玩凡人修仙传：人界篇？国服连接、旧角色与古宝入口](docs/fanren-mortal-cn-role-artifact-storage.md) | 国服连接、旧区服角色与古宝解锁及资源空间 |

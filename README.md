@@ -176,6 +176,7 @@
 
 | 游戏 | 专题入口 | 重点解决的问题 |
 | --- | --- | --- |
+| 香肠派对国服 | [国外怎么玩香肠派对？国服连接、电脑入口与账号安全](docs/sausage-cn-device-login-safety.md) | 手机电脑连接、下载资格与角色及登录二维码核对 |
 | 装甲战争国服 | [国外怎么玩装甲战争？国服连接与战火平台、联运入口区别](docs/armored-warfare-cn-platform-channel.md) | 国服连接、战火平台安装与联运账号及礼包资格 |
 | 萤火突击国服 | [国外怎么玩萤火突击？国服连接与撤离后枪皮变化排查](docs/firefly-cn-extraction-skin-task.md) | 原国服连接、撤离后临时枪皮与仓库任务条件 |
 | 最强蜗牛国服 | [国外怎么玩最强蜗牛？国服连接、旧手机号与换机存档](docs/super-snail-cn-phone-account-save.md) | 本机回国连接、旧手机号验证与换机存档核对 |

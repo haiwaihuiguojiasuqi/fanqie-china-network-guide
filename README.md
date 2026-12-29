@@ -176,6 +176,7 @@
 
 | 游戏 | 专题入口 | 重点解决的问题 |
 | --- | --- | --- |
+| 奇迹MU国服 | [国外怎么玩奇迹mu？国服连接、渠道补丁与联合特区排查](docs/mu-cn-channel-patch-union-zone.md) | PC国服连接、两渠道补丁与联合特区条件 |
 | 无尽冬日国服 | [国外怎么玩无尽冬日？国服连接、微信原账号与重新验证排查](docs/wjdr-cn-wechat-account-verification.md) | 国服连接、微信原号、验证与渠道功能差异 |
 | 自在西游国服 | [怎么在国外玩自在西游？国服连接、竞技异常与三千幻境更新排查](docs/zzxy-cn-arena-phantom-update.md) | 国服连接、该届竞技处理与幻境及装备更新排查 |
 | 这就是江湖国服 | [怎么在国外玩这就是江湖？国服连接、珍宝页签与侠隐岛条件](docs/this-is-jianghu-cn-inventory-island.md) | 国服连接、更新后道具分类与侠隐岛条件排查 |

@@ -176,6 +176,7 @@
 
 | 游戏 | 专题入口 | 重点解决的问题 |
 | --- | --- | --- |
+| 命运方舟国服 | [国外怎么玩命运方舟？PC国服连接与掌上助手、网页云区别](docs/lostark-cn-client-companion-cloud.md) | PC国服连接、掌上助手和网页云入口区别 |
 | 乱世终结战国服 | [怎么在国外玩乱世终结战？国服连接与区服玩法差异排查](docs/chaos-end-cn-server-rules.md) | 国服连接、焕新服范围与行军及城战条件排查 |
 | 凡人传说国服 | [怎么在国外玩凡人传说？国服连接、大世界选区与更新排查](docs/immortal-tales-cn-world-update.md) | 国服连接、大世界选区与更新及灵药园条件排查 |
 | 剑灵国服 | [国外怎么玩剑灵？国服选服、安装组件与连接排查](docs/blade-soul-cn-client-selection.md) | 国服三类客户端选择、安装组件与连接排查 |

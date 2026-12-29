@@ -176,6 +176,7 @@
 
 | 游戏 | 专题入口 | 重点解决的问题 |
 | --- | --- | --- |
+| 王者荣耀世界国服 | [在日本怎么玩王者荣耀：世界？国服连接与正式服、体验服账号排查](docs/honor-kings-world-cn-test-account.md) | 国服连接、测试资格与正式服角色身份排查 |
 | 卧龙吟手机版国服 | [怎么在国外玩卧龙吟-手机版？原区连接、维护与新世界入口排查](docs/wolongyin-mobile-cn-maintenance-season.md) | 手机原区连接、维护计划与新世界赛季入口排查 |
 | 三剑豪国服 | [怎么在国外玩三剑豪？国服连接、原渠道更新与新版显示排查](docs/sanjianhao-cn-update-display.md) | 国服连接、渠道更新与终伤及战斗显示排查 |
 | 命运方舟国服 | [国外怎么玩命运方舟？PC国服连接与掌上助手、网页云区别](docs/lostark-cn-client-companion-cloud.md) | PC国服连接、掌上助手和网页云入口区别 |

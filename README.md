@@ -176,6 +176,7 @@
 
 | 游戏 | 专题入口 | 重点解决的问题 |
 | --- | --- | --- |
+| 原始传奇 | [怎么在国外玩原始传奇？国服连接、鸿蒙适配与跨端账号排查](docs/yscq-cn-harmony-cross-device-account.md) | 国服连接、鸿蒙安装适配与跨端账号关系 |
 | 传奇世界PC国服 | [在日本怎么玩传奇世界？PC国服连接、客户端版本与安卓互通范围](docs/woool-cn-client-android-interoperability.md) | PC连接、四版本客户端与安卓互通范围 |
 | 魂斗罗：归来 | [怎么在国外玩魂斗罗：归来？国服连接、QQ微信与新版剧情入口](docs/contra-cn-qq-wechat-story-display.md) | 手机国服连接、QQ微信身份与剧情/伤害显示改版 |
 | 造梦西游OL | [怎么在国外玩造梦西游ol？国服连接、iPad旧HD与体验服资格](docs/zmxyol-cn-ipad-hd-test-access.md) | 国服连接、iPad旧HD整合与体验服白名单 |

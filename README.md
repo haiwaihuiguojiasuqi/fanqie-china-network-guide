@@ -176,6 +176,7 @@
 
 | 游戏 | 专题入口 | 重点解决的问题 |
 | --- | --- | --- |
+| 英魂之刃PC国服 | [怎么在国外玩英魂之刃？PC连接、99与QQ入口及完整端资源](docs/cos-cn-99-qq-client-resources.md) | PC连接、99与QQ入口及各渠道完整资源 |
 | 荒野迷城国服 | [怎么在国外玩荒野迷城？国服连接、积分显示与研究确认排查](docs/hymc-cn-points-ui-research-confirmation.md) | 手机连接、积分分类与联盟研究确认 |
 | 彩虹岛PC国服 | [国外怎么玩彩虹岛？PC国服连接、分卷安装与网页维护排查](docs/latale-cn-pc-install-web-maintenance.md) | PC连接、分卷安装与网页维护及预约入口 |
 | 龙之谷PC国服 | [国外怎么玩龙之谷？PC国服连接、版本入口与互通后角色排查](docs/dragon-nest-cn-version-merge-roles.md) | PC连接、经典客户端与指定互通角色物品 |

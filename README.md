@@ -176,6 +176,7 @@
 
 | 游戏 | 专题入口 | 重点解决的问题 |
 | --- | --- | --- |
+| 龙之谷PC国服 | [国外怎么玩龙之谷？PC国服连接、版本入口与互通后角色排查](docs/dragon-nest-cn-version-merge-roles.md) | PC连接、经典客户端与指定互通角色物品 |
 | 野兽领主：新世界国服 | [国外怎么玩野兽领主：新世界？手游连接与页游停运范围排查](docs/beastlord-cn-mobile-web-channel-scope.md) | 手游连接、页游停运范围与旧活动年份 |
 | 奇迹MU国服 | [国外怎么玩奇迹mu？国服连接、渠道补丁与联合特区排查](docs/mu-cn-channel-patch-union-zone.md) | PC国服连接、两渠道补丁与联合特区条件 |
 | 无尽冬日国服 | [国外怎么玩无尽冬日？国服连接、微信原账号与重新验证排查](docs/wjdr-cn-wechat-account-verification.md) | 国服连接、微信原号、验证与渠道功能差异 |

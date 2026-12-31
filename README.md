@@ -176,6 +176,7 @@
 
 | 游戏 | 专题入口 | 重点解决的问题 |
 | --- | --- | --- |
+| 叫我万岁爷 | [怎么在国外玩叫我万岁爷？原角色连接、更新兼容与道具确认排查](docs/wsy-cn-account-update-confirmation.md) | 原角色连接、苹果兼容与更新确认提示 |
 | 阿瓦隆之王 | [怎么在国外玩阿瓦隆之王？原账号连接、卡顿排查与客服工单](docs/avalon-cn-account-support-status.md) | 原渠道连接、账号保护与联盟/工单状态排查 |
 | 龙武2 PC国服 | [国外怎么玩龙武2？PC国服连接、手动补丁与资源文件报错](docs/longwu2-cn-patch-resource-files.md) | PC连接、自动与手动更新区别及资源文件报错 |
 | 原始传奇 | [怎么在国外玩原始传奇？国服连接、鸿蒙适配与跨端账号排查](docs/yscq-cn-harmony-cross-device-account.md) | 国服连接、鸿蒙安装适配与跨端账号关系 |

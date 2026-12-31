@@ -176,6 +176,7 @@
 
 | 游戏 | 专题入口 | 重点解决的问题 |
 | --- | --- | --- |
+| 全民水浒 | [怎么在国外玩全民水浒？国服连接、登录数据与更新排查](docs/qmsh-cn-login-data-update.md) | 原国服连接、登录数据隔离与更新维护排查 |
 | 黎明觉醒：生机 | [国外怎么玩黎明觉醒：生机？国服连接、卡顿判断与生存状态排查](docs/lmjx-cn-connection-survival-status.md) | 国服线路、画面卡顿与角色生存状态区分 |
 | 叫我万岁爷 | [怎么在国外玩叫我万岁爷？原角色连接、更新兼容与道具确认排查](docs/wsy-cn-account-update-confirmation.md) | 原角色连接、苹果兼容与更新确认提示 |
 | 阿瓦隆之王 | [怎么在国外玩阿瓦隆之王？原账号连接、卡顿排查与客服工单](docs/avalon-cn-account-support-status.md) | 原渠道连接、账号保护与联盟/工单状态排查 |

@@ -176,6 +176,7 @@
 
 | 游戏 | 专题入口 | 重点解决的问题 |
 | --- | --- | --- |
+| 侏罗纪军团 | [怎么在国外玩侏罗纪军团？原角色连接、勇士合成与渠道版本核对](docs/jurassic-cn-merge-channel-version.md) | 原角色连接、勇士合成条件及跨渠道版本核对 |
 | 全民江湖 | [怎么在国外玩全民江湖？国服连接、武功响应与苹果兼容排查](docs/qmjh-cn-skills-device-connection.md) | 原国服连接、主动被动武功与苹果兼容 |
 | 弹弹岛2 | [怎么在国外玩弹弹岛2？国服组队连接、行动值与更新排查](docs/ddd2-cn-match-action-update.md) | 原国服组队、技能行动值与苹果更新兼容 |
 | 我在大清当皇帝 | [怎么在国外玩我在大清当皇帝？国服连接、系统更新与玩法条件](docs/daqing-cn-device-lineup-conditions.md) | 原国服连接、苹果兼容与校场联姻条件排查 |

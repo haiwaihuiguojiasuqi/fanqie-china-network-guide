@@ -176,6 +176,7 @@
 
 | 游戏 | 专题入口 | 重点解决的问题 |
 | --- | --- | --- |
+| 新斗罗大陆 | [怎么在国外玩新斗罗大陆？国服连接、原区服与代金券到账排查](docs/newdldl-cn-role-voucher-delivery.md) | 原国服连接、区服查询与订单交付状态核对 |
 | 奥特曼系列OL | [怎么在国外玩奥特曼系列ol？国服连接、战斗倍速与周年活动排查](docs/atmol-cn-battle-speed-event.md) | 原国服连接、战斗倍速区别与周年活动条件 |
 | 侏罗纪军团 | [怎么在国外玩侏罗纪军团？原角色连接、勇士合成与渠道版本核对](docs/jurassic-cn-merge-channel-version.md) | 原角色连接、勇士合成条件及跨渠道版本核对 |
 | 全民江湖 | [怎么在国外玩全民江湖？国服连接、武功响应与苹果兼容排查](docs/qmjh-cn-skills-device-connection.md) | 原国服连接、主动被动武功与苹果兼容 |

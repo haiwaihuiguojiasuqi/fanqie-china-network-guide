@@ -176,6 +176,7 @@
 
 | 游戏 | 专题入口 | 重点解决的问题 |
 | --- | --- | --- |
+| 我叫MT | [怎么在国外玩我叫mt？原版国服连接、版本识别与卡牌进阶排查](docs/mt-original-cn-version-card-upgrade.md) | 原版国服连接、旧版本标签与卡牌进阶范围 |
 | 奇迹：觉醒 | [怎么在国外玩奇迹：觉醒？国服连接、登录身份与新版入口排查](docs/qjjx-cn-login-menu-compatibility.md) | 原国服连接、苹果登录数据与入口兼容问题 |
 | 六龙争霸 | [怎么在国外玩六龙争霸？国服连接、元旦庆典与苹果更新排查](docs/sixdragons-cn-event-update.md) | 原国服连接、元旦活动条件与苹果安装问题 |
 | 女神联盟2 | [怎么在国外玩女神联盟2？国服连接、切后台闪退与切账号卡死排查](docs/ns2-cn-background-account-audio.md) | 原国服连接、切后台闪退与切账号卡死排查 |

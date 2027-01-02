@@ -176,6 +176,7 @@
 
 | 游戏 | 专题入口 | 重点解决的问题 |
 | --- | --- | --- |
+| 雷电：觉醒 | [怎么在国外玩雷电：觉醒？国服连接、双机卡顿与账号ID核对](docs/raiden-awakening-cn-coop-account.md) | 国服连接、双机请求与账号ID核对 |
 | 隋唐英杰传 | [怎么在国外玩隋唐英杰传？登录连接、云存档与读档花屏排查](docs/suitang-cn-cloud-save-loading.md) | 登录连接、回合初存档例外与读档花屏 |
 | 超级舰队 | [怎么在国外玩超级舰队？国服连接、苹果登录与回归基地排查](docs/super-fleet-cn-gamecenter-return-base.md) | 国服连接、Game Center身份与回归基地位置 |
 | 征途手机版 | [怎么在国外玩征途手机版？国服连接、怀旧服入口与维护范围核对](docs/zhengtu-mobile-cn-classic-nostalgia.md) | 国服连接、怀旧服找角色与经典版维护范围 |

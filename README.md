@@ -176,6 +176,7 @@
 
 | 游戏 | 专题入口 | 重点解决的问题 |
 | --- | --- | --- |
+| 超级舰队 | [怎么在国外玩超级舰队？国服连接、苹果登录与回归基地排查](docs/super-fleet-cn-gamecenter-return-base.md) | 国服连接、Game Center身份与回归基地位置 |
 | 征途手机版 | [怎么在国外玩征途手机版？国服连接、怀旧服入口与维护范围核对](docs/zhengtu-mobile-cn-classic-nostalgia.md) | 国服连接、怀旧服找角色与经典版维护范围 |
 | 斗罗大陆：魂师对决 | [怎么在国外玩斗罗大陆：魂师对决？国服连接、月卡续费与换机角色排查](docs/hsdj-cn-subscription-role-device.md) | 原国服连接、苹果月卡续费与原角色权益 |
 | 山海与妖灵 | [怎么在国外玩山海与妖灵？原渠道连接与停运节点核对](docs/shyyl-cn-channel-service-dates.md) | 原渠道存量角色连接、注册与停运节点 |

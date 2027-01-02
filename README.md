@@ -176,6 +176,7 @@
 
 | 游戏 | 专题入口 | 重点解决的问题 |
 | --- | --- | --- |
+| 道友请留步 | [怎么在国外玩道友请留步？国服连接、战区互通与原渠道核对](docs/daoyou-cn-warzone-channel.md) | 原国服连接、战区互通与4399渠道范围 |
 | 魔之谷 | [怎么在国外玩魔之谷？国服连接、商店结算与战斗异常排查](docs/magic-valley-cn-auction-battle.md) | 国服连接、拍卖结束时间与战斗异常 |
 | 雷电：觉醒 | [怎么在国外玩雷电：觉醒？国服连接、双机卡顿与账号ID核对](docs/raiden-awakening-cn-coop-account.md) | 国服连接、双机请求与账号ID核对 |
 | 隋唐英杰传 | [怎么在国外玩隋唐英杰传？登录连接、云存档与读档花屏排查](docs/suitang-cn-cloud-save-loading.md) | 登录连接、回合初存档例外与读档花屏 |
